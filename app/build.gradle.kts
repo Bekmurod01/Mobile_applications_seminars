@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "uz.ttpu.architecting_compose"
+    namespace = "uz.ttpu.side_effect"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "uz.ttpu.architecting_compose"
+        applicationId = "uz.ttpu.side_effect"
         minSdk = 24
         targetSdk = 37
         versionCode = 1

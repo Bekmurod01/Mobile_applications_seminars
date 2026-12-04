@@ -1,4 +1,4 @@
-package uz.ttpu.architecting_compose.ui.theme
+package uz.ttpu.side_effect.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

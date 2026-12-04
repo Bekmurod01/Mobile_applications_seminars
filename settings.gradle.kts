@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Architecting_Compose"
+rootProject.name = "Side-Effect"
 include(":app")
  

@@ -1,4 +1,4 @@
-package uz.ttpu.architecting_compose
+package uz.ttpu.side_effect
 
 import org.junit.Test
 

@@ -1,4 +1,4 @@
-package uz.ttpu.architecting_compose.ui.theme
+package uz.ttpu.side_effect.ui.theme
 
 import android.app.Activity
 import android.os.Build
@@ -34,7 +34,7 @@ private val LightColorScheme = lightColorScheme(
 )
 
 @Composable
-fun Architecting_ComposeTheme(
+fun SideEffectTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     // Dynamic color is available on Android 12+
     dynamicColor: Boolean = true,
